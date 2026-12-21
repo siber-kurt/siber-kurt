@@ -1,0 +1,97 @@
+{
+  "login": "siber-kurt",
+  "name": "GABRIEL",
+  "initials": "GP",
+  "tagline": "Full-stack geliştirici · e-ticaret",
+  "about": [
+    "feat: uçtan uca e-ticaret mağazası kuruyorum",
+    "feat: Medusa ile sunucu, sade JavaScript ile vitrin",
+    "fix: güvenliği ilk günden düşünürüm",
+    "docs: her şeyi Türkçe ve sade yazarım",
+    "chore: kahve ☕ → kod → canlıya alma"
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "short": "JS",
+      "color": "#f1e05a"
+    },
+    {
+      "name": "TypeScript",
+      "short": "TS",
+      "color": "#3178c6"
+    },
+    {
+      "name": "Node.js",
+      "short": "N",
+      "color": "#5fa04e"
+    },
+    {
+      "name": "Medusa",
+      "short": "M",
+      "color": "#9b7cf6"
+    },
+    {
+      "name": "React",
+      "short": "R",
+      "color": "#61dafb"
+    },
+    {
+      "name": "PostgreSQL",
+      "short": "PG",
+      "color": "#4169e1"
+    },
+    {
+      "name": "HTML",
+      "short": "H",
+      "color": "#e34c26"
+    },
+    {
+      "name": "CSS",
+      "short": "C",
+      "color": "#663399"
+    },
+    {
+      "name": "Git",
+      "short": "G",
+      "color": "#f05032"
+    },
+    {
+      "name": "Cloudflare",
+      "short": "CF",
+      "color": "#f38020"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bahçe-i Şifa",
+      "desc": "Şifalı bitki ve doğal ürün mağazası: vitrin, sepet, ödeme",
+      "lang": "JavaScript",
+      "url": ""
+    },
+    {
+      "name": "Bahçe-i Şifa Sunucu",
+      "desc": "Medusa tabanlı sunucu: sipariş, ödeme, Telegram bildirimi",
+      "lang": "TypeScript",
+      "url": ""
+    },
+    {
+      "name": "Yönetim paneli",
+      "desc": "Kampanya, üst şerit, tedarikçi ve bildirim ayarları",
+      "lang": "TypeScript",
+      "url": ""
+    },
+    {
+      "name": "Alışveriş asistanı",
+      "desc": "Ürün sorularını yanıtlayan mağaza asistanı",
+      "lang": "JavaScript",
+      "url": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/siber-kurt"
+    }
+  ]
+}
