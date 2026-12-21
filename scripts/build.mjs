@@ -2,6 +2,7 @@
 // GITHUB_TOKEN ya da GH_TOKEN varsa güncel sayılar GitHub'dan alınır; yoksa profile/data.json kullanılır.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -249,7 +250,9 @@ const KARTLAR = { baslik: baslikKart, hakkinda: hakkindaKart, yigin: yiginKart, 
 for (const [ad, f] of Object.entries(KARTLAR)) for (const m of ['dark', 'light']) writeFileSync(join(KOK, `cards/${ad}-${m}.svg`), f(TEMA[m], v));
 cfg.links.forEach((l, i) => { for (const m of ['dark', 'light']) writeFileSync(join(KOK, `cards/link-${i}-${m}.svg`), baglantiKart(TEMA[m], l, i)); });
 
-const resim = (ad, alt, w = W) => `<picture><source media="(prefers-color-scheme: light)" srcset="cards/${ad}-light.svg"><img src="cards/${ad}-dark.svg" alt="${esc(alt)}" width="${w}"></picture>`;
+// Sürüm etiketi: kart değişince adres de değişir, GitHub'ın resim önbelleği eskisini göstermez
+const sur = f => createHash('sha1').update(readFileSync(join(KOK, f))).digest('hex').slice(0, 8);
+const resim = (ad, alt, w = W) => `<picture><source media="(prefers-color-scheme: light)" srcset="cards/${ad}-light.svg?v=${sur(`cards/${ad}-light.svg`)}"><img src="cards/${ad}-dark.svg?v=${sur(`cards/${ad}-dark.svg`)}" alt="${esc(alt)}" width="${w}"></picture>`;
 const P = cfg.projects.filter(p => p.url);
 const readme = `<!-- Bu dosya scripts/build.mjs ile üretilir. Değiştirmek için profile/config.json dosyasını düzenleyin. -->
 <div align="center">
