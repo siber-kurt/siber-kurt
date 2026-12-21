@@ -1,7 +1,7 @@
 <!-- Bu dosya scripts/build.mjs ile üretilir. Değiştirmek için profile/config.json dosyasını düzenleyin. -->
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="cards/baslik-light.svg"><img src="cards/baslik-dark.svg" alt="GABRIEL — Full-stack geliştirici · e-ticaret" width="840"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="cards/baslik-light.svg"><img src="cards/baslik-dark.svg" alt="SIBER KURT — Full-stack geliştirici · e-ticaret" width="840"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="cards/hakkinda-light.svg"><img src="cards/hakkinda-dark.svg" alt="Hakkımda: feat: uçtan uca e-ticaret mağazası kuruyorum · feat: Medusa ile sunucu, sade JavaScript ile vitrin · fix: güvenliği ilk günden düşünürüm · docs: her şeyi Türkçe ve sade yazarım · chore: kahve ☕ → kod → canlıya alma" width="840"></picture>
 
