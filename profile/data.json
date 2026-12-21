@@ -1,11 +1,11 @@
 {
  "guncel": "2026-12-21",
- "commits": 0,
+ "commits": 1,
  "prs": 0,
  "issues": 0,
  "stars": 0,
  "repos": 2,
- "toplamKatki": 1,
+ "toplamKatki": 3,
  "gunler": [
   {
    "t": "2025-12-21",
@@ -1834,34 +1834,14 @@
   },
   {
    "t": "2026-12-21",
-   "n": 1,
+   "n": 3,
    "s": 4
   }
  ],
  "diller": {
   "JavaScript": {
-   "size": 467906,
+   "size": 20930,
    "color": "#f1e05a"
-  },
-  "CSS": {
-   "size": 322570,
-   "color": "#663399"
-  },
-  "HTML": {
-   "size": 57407,
-   "color": "#e34c26"
-  },
-  "Python": {
-   "size": 56903,
-   "color": "#3572A5"
-  },
-  "TypeScript": {
-   "size": 534909,
-   "color": "#3178c6"
-  },
-  "Batchfile": {
-   "size": 1874,
-   "color": "#C1F12E"
   }
  }
 }

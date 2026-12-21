@@ -9,7 +9,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="cards/sayilar-light.svg"><img src="cards/sayilar-dark.svg" alt="Commit 209, PR 0, issue 0, yıldız 0, depo 2" width="840"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="cards/diller-light.svg"><img src="cards/diller-dark.svg" alt="Diller: JavaScript, CSS, HTML, Python, TypeScript, Batchfile" width="840"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="cards/diller-light.svg"><img src="cards/diller-dark.svg" alt="Diller: JavaScript" width="840"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="cards/seri-light.svg"><img src="cards/seri-dark.svg" alt="Son bir yılda 209 katkı" width="840"></picture>
 
