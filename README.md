@@ -7,11 +7,11 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="cards/yigin-light.svg?v=8325e8a6"><img src="cards/yigin-dark.svg?v=188fcac9" alt="Araçlar: JavaScript, TypeScript, Node.js, Medusa, React, PostgreSQL, HTML, CSS, Git, Cloudflare" width="840"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="cards/sayilar-light.svg?v=9bf5629d"><img src="cards/sayilar-dark.svg?v=f9402976" alt="Commit 209, PR 0, issue 0, yıldız 0, depo 2" width="840"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="cards/sayilar-light.svg?v=c4010ba4"><img src="cards/sayilar-dark.svg?v=7045273e" alt="Commit 209, PR 0, issue 0, yıldız 0, depo 2" width="840"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="cards/diller-light.svg?v=48fb969e"><img src="cards/diller-dark.svg?v=8d23a496" alt="Diller: JavaScript" width="840"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="cards/seri-light.svg?v=d2ea3451"><img src="cards/seri-dark.svg?v=30558299" alt="Son bir yılda 209 katkı" width="840"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="cards/seri-light.svg?v=53f71419"><img src="cards/seri-dark.svg?v=8a95487d" alt="Son bir yılda 209 katkı" width="840"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="cards/projeler-light.svg?v=7ad85c80"><img src="cards/projeler-dark.svg?v=ee9c71ea" alt="Projeler: Bahçe-i Şifa, Bahçe-i Şifa Sunucu, Yönetim paneli, Alışveriş asistanı" width="840"></picture>
 
